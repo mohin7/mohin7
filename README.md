@@ -17,6 +17,7 @@ I turn ideas into shipped products — from design and development to deployment
 - [**Website Test**](https://speed.uxatom.com) — Website performance testing and troubleshooting guides with AI
 - [**OpenLogi**](https://openlogi.uxatom.com) — Linux app for Logitech mice
 - [**Aula**](https://aula.uxatom.com) — Keyboard customization for macOS
+- [**SM Graphics**](https://shuvosg.com) — Electrical works & CCTV services, Singapore Based
 - [**Shikor**](https://shikor.uxatom.com) — IoT-based projects
 
 ---
