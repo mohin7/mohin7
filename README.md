@@ -12,6 +12,7 @@ I turn ideas into shipped products — from design and development to deployment
 ### Products & Projects
 
 - [**UXAtom**](https://uxatom.com) — Digital product design and development
+- [**FixHobe**](https://fixhobe.com) — Home repairs, made simple
 - [**Prepo**](https://chakri.uxatom.com) — Job preparation and career resources with AI
 - [**Website Test**](https://speed.uxatom.com) — Website performance testing and troubleshooting guides with AI
 - [**OpenLogi**](https://openlogi.uxatom.com) — Linux app for Logitech mice
